@@ -1,12 +1,14 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import ImcScreen from './screens/ImcScreen';
+import TemperaturaScreen from './screens/TemperaturaScreen';
+import FlexScreen from './screens/FlexScreen';
+import CalcularScreen from './screens/CalcularScreen';
+import ListaScreen from './screens/ListaScreen';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <ListaScreen/>
   );
 }
 
